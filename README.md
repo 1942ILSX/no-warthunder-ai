@@ -185,4 +185,4 @@ The suite covers the real Go bridge, observation/action parity, PPO/GAE,
 truncation bootstrapping, resume invariants, distillation, recovery, sampler
 identity, provenance and release gates. The last complete run passed 149 tests.
 
-Licensed under the [MIT License](LICENSE).
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
